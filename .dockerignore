@@ -1,0 +1,10 @@
+.git
+.Rproj.user
+*.Rproj
+.Rhistory
+.RData
+renv/library
+renv/local
+renv/cellar
+renv/staging
+report
