@@ -16,7 +16,7 @@ insurance are more likely to report unmet dental care need, using NHANES 2015-20
 
 ## What you need
 
-R, make, Pandoc (it comes with RStudio), and an internet connection.
+To run the code yourself: R, make, Pandoc (it comes with RStudio), and an internet connection. To use Docker: Docker and make.
 
 ## How to make the report
 
@@ -67,8 +67,7 @@ Docker installed and running. In the project folder, run:
 docker build -t pavithras33/unmet-dental-care-insurance-nhanes .
 ```
 
-The first build takes several minutes because the R packages are installed. Before building, check
-that the R version on the first line of the `Dockerfile` matches the R version at the top of `renv.lock`.
+The first build takes several minutes because the R packages are installed.
 
 ## DockerHub
 
